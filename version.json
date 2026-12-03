@@ -1,9 +1,9 @@
 {
-  "version_code": 29,
-  "version_name": "1.4.7",
-  "apk_url": "https://github.com/DeadZone-0/AnimeZe/releases/download/v1.4.7/app-universal-release.apk",
-  "apk_url_armeabi_v7a": "https://github.com/DeadZone-0/AnimeZe/releases/download/v1.4.7/app-armeabi-v7a-release.apk",
-  "release_notes": "• Edit and delete your own Community posts\n• Manage featured Gacha rewards from the admin panel\n• Compact episode-page advertising and general fixes",
+  "version_code": 30,
+  "version_name": "1.4.8",
+  "apk_url": "https://github.com/DeadZone-0/AnimeZe/releases/download/v1.4.8/app-universal-release.apk",
+  "apk_url_armeabi_v7a": "https://github.com/DeadZone-0/AnimeZe/releases/download/v1.4.8/app-armeabi-v7a-release.apk",
+  "release_notes": "• 2026 Yearly Wrapped: personalized anime stats, Anime Twin matching, music & shareable poster cards\n• Migrated backend database to self-hosted local SQLite infrastructure\n• Bug fixes and performance improvements",
   "desktop": {
     "version_code": 2,
     "version_name": "1.0.1",
