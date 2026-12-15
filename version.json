@@ -1,9 +1,10 @@
 {
-  "version_code": 30,
-  "version_name": "1.4.8",
-  "apk_url": "https://github.com/DeadZone-0/AnimeZe/releases/download/v1.4.8/app-universal-release.apk",
-  "apk_url_armeabi_v7a": "https://github.com/DeadZone-0/AnimeZe/releases/download/v1.4.8/app-armeabi-v7a-release.apk",
-  "release_notes": "• 2026 Yearly Wrapped: personalized anime stats, Anime Twin matching, music & shareable poster cards\n• Migrated backend database to self-hosted local SQLite infrastructure\n• Bug fixes and performance improvements",
+  "version_code": 31,
+  "version_name": "1.5.0",
+  "apk_url": "https://github.com/DeadZone-0/AnimeZe/releases/download/v1.5.0/app-universal-release.apk",
+  "apk_url_arm64_v8a": "https://github.com/DeadZone-0/AnimeZe/releases/download/v1.5.0/app-arm64-v8a-release.apk",
+  "apk_url_armeabi_v7a": "https://github.com/DeadZone-0/AnimeZe/releases/download/v1.5.0/app-armeabi-v7a-release.apk",
+  "release_notes": "• Fast MangaKatana reader & Light Novel reader upgrades\n• GIFs in Watch, Manga & Community comments\n• Redesigned Search with multi-tag filters & 18+ mode\n• Episode/community alerts, WatchParty links & faster launch",
   "desktop": {
     "version_code": 2,
     "version_name": "1.0.1",
